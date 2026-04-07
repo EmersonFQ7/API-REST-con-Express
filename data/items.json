@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1775523995269,
+    "nombre": "Monitor 4K",
+    "descripcion": "ACTUALIZADO: Ahora con soporte HDR"
+  },
+  {
+    "id": 1775524772723,
+    "nombre": "Mouse",
+    "descripcion": "Gamer red dragon"
+  },
+  {
+    "id": 1775524846781,
+    "nombre": "USB",
+    "descripcion": "64 GB"
+  },
+  {
+    "id": 1775524938740,
+    "nombre": "Celular",
+    "descripcion": "Xiomi Redmi 11C"
+  },
+  {
+    "id": 1775524967682,
+    "nombre": "Iphone",
+    "descripcion": "12 pro"
+  },
+  {
+    "id": 1775524991400,
+    "nombre": "Iphone",
+    "descripcion": "15 pro max"
+  }
+]
